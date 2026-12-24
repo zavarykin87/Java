@@ -10,10 +10,10 @@ public class BinarySearch {
             int guess = list[middle];
             if (guess == item) {
                 return middle;
-            } else if (guess > item) {
-                high = middle - 1;
+            } else if (guess > item) { 
+                high = middle - 1; // смещаемся в левую сторону
             } else {
-                low = middle + 1;
+                low = middle + 1; // смещаемся в правую сторону
             }
         }
         return -1;
